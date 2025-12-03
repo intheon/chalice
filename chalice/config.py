@@ -163,7 +163,15 @@ class Config(object):
             return 'python3.6'
         elif (major, minor) <= (3, 7):
             return 'python3.7'
-        return 'python3.8'
+        elif (major, minor) <= (3, 8):
+            return 'python3.8'
+        elif (major, minor) <= (3, 9):
+            return 'python3.9'
+        elif (major, minor) <= (3, 10):
+            return 'python3.10'
+        elif (major, minor) <= (3, 11):
+            return 'python3.11'
+        return 'python3.12'
 
     @property
     def layers(self):
